@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador: Formação do Solo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Simulador: Formação do Solo 🌍</h1>
+        <p id="description">Fase 1: Rocha Exposta. O clima começa a agir...</p>
+        
+        <div class="soil-profile">
+            <div id="horizon-O" class="layer hidden">Horizonte O (Matéria Orgânica)</div>
+            <div id="horizon-A" class="layer hidden">Horizonte A (Solo Topo/Húmus)</div>
+            <div id="horizon-B" class="layer hidden">Horizonte B (Subsolo)</div>
+            <div id="horizon-R" class="layer">Rocha-Mãe (Intacta)</div>
+        </div>
+
+        <div class="controls">
+            <button id="action-btn" onclick="advanceErosion()">Provocar Intemperismo (Cliques: <span id="click-count">0</span>/10)</button>
+        </div>
+        
+        <div id="educational-fact" class="fact-box">
+            <strong>Fato Científico:</strong> A formação do solo começa com o intemperismo, que fragmenta a rocha por meio da chuva, vento e variação de temperatura.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
